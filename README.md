@@ -222,9 +222,11 @@ Add images to `~/Pictures/wallpapers`, then use **Waypaper** (GUI) or **Noctalia
 
 ---
 
-## 📄 License
+## 📄 License & Contact
 
 MIT License — see [LICENSE](./LICENSE). Third-party tools retain their original licenses as listed in the credits above.
+
+- **Direct Contact:** [zuwiabrar@gmail.com](mailto:zuwiabrar@gmail.com)
 
 <div align="center">
 
